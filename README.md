@@ -1,4 +1,4 @@
-# Employee Leave Management System (ELMS) – Manual Testing Based Project
+# Employee Leave Management System (ELMS) – Manual Testing Based Project.
 
 ## Project Overview
 

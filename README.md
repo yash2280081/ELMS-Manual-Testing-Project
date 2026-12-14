@@ -53,7 +53,7 @@ This project was performed as part of software testing training to gain hands-on
 
 ## Project Type
 
-**Training / Institute Practice Project**
+**Training / Institute Practice Project** :
 
 ## Disclaimer
 
